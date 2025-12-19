@@ -1,0 +1,16 @@
+/* Global reset for a full-/* Fullscreen canvas game setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #2c3e50;
+  touch-action: manipulation;
+}
